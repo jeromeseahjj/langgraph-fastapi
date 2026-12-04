@@ -20,3 +20,8 @@ htmlcov/
 
 # macOS
 .DS_Store
+
+# Project folder
+/app/docs/projects/*/
+!/app/docs/projects/_template/
+!/app/docs/projects/_template/**
